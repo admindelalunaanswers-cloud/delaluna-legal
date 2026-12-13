@@ -1,8 +1,8 @@
 # PRIVACY POLICY
 
-*Version 2026.11.04 — Updated November 4, 2026*
+*Version 2026.11.04*
 
-By accessing and using any mobile application, website, social forums, activities, events, and/or other Platform (collectively, "Platform," as further defined in our Terms of Service) which are or may be provided from time to time by Delaluna Answers LLC, a Florida limited liability company ("Company," "us", "we", "our"), user ("you," "your," "User") expressly agree to the terms and conditions of this Privacy Policy, which together with our Terms of Service constitute the "Agreement" and is a material prerequisite to your use of our Platform. We may modify the terms of this Policy at any time.
+By accessing and using any mobile application, website, social forums, activities, events, and/or other Platform (collectively, "Platform," as further defined in our [Terms of Service](Terms_of_Service.md)) which are or may be provided from time to time by Delaluna Answers LLC, a Florida limited liability company ("Company," "us", "we", "our"), user ("you," "your," "User") expressly agree to the terms and conditions of this Privacy Policy, which together with our [Terms of Service](Terms_of_Service.md) constitute the "Agreement" and is a material prerequisite to your use of our Platform. We may modify the terms of this Policy at any time.
 
 ## LAWFUL PURPOSE; MINIMUM AGE
 
@@ -64,7 +64,7 @@ We may de-identify (anonymize) or aggregate Personal Information so that we may 
 
 Personal Information will be used solely for these or other legitimate business purposes, on the good faith belief that it is necessary or appropriate to do so.
 
-**We do not sell or lease User data to others.**
+We do not sell or lease User data to others.
 
 ## PERSONAL INFORMATION; INFORMATION WE COLLECT
 
@@ -72,11 +72,11 @@ Personal Information will be used solely for these or other legitimate business 
 
 It is your responsibility to ensure the Personal Information you provide to us is accurate, complete and up-to date.
 
-You grant us permission to use your Personal Information in accordance with this Privacy Policy and our Terms of Service.
+You grant us permission to use your Personal Information in accordance with this Privacy Policy and our [Terms of Service](Terms_of_Service.md).
 
-In order to use the Platform, you may be permitted or required to establish an account or login credentials, or otherwise provide certain Personal Information
+In order to use the Platform, you may be permitted or required to establish an account or login credentials, or otherwise provide certain Personal Information.
 
-**Identifiers.** May include full name, title, age, date of birth, time and place of birth, alias, postal address, email address, telephone number, username, account credentials, IP address, device identifiers, and government-issued identification numbers (if or when required for age-restricted Platform), company web address, street address, , and other people's data you give us, such as a partner's birth details.
+**Identifiers.** May include full name, title, age, date of birth, time and place of birth, alias, postal address, email address, telephone number, username, account credentials, IP address, device identifiers, and government-issued identification numbers (if or when required for age-restricted Platform), company web address, street address, and other people's data you give us, such as a partner's birth details.
 
 **Customer Records Information.** May include billing address, order history, and records of products, features, or services purchased, obtained, or considered.
 
@@ -96,13 +96,13 @@ In order to use the Platform, you may be permitted or required to establish an a
 
 **Sensitive Personal Information (where applicable).** May include government-issued identification numbers used solely for age-verification or legal compliance (driver's license, passport, etc.), credit/debit card numbers, precise geolocation, racial or ethnic origin, religious beliefs, health related information, social security number. We do not use or disclose Sensitive Personal Information for any purpose except for providing you with Platform, and not for any purpose requiring an opt-out.
 
-**Voluntarily Provided Personal Information.** We also collect any other Personal Information you choose to provide, including messages, chat transcripts, readings, session content (which may be via chat, video, audio, or other media), comments in social features, posts or interactions on our social media or communication forums, and information you provide in emails, texts, uploads, forums, or other communications, and other User Content as defined in our Terms of Service. This may include your comments, posts, reactions, and contact list information if you link or register through a Third-Party Social Media Service. User Content provided during readings, chats, and other communications on the Platform will or may be disclosed to Company to Company's providers of reading services, which may be human or artificial intelligence readers, and Third Party Servicers who service the Platform. Platform services may involve disclosure of relationship issues, health concerns, emotional struggles, religious/spiritual beliefs, family matters. Do not submit sensitive Personal Information that you do not wish to disclose. You are never required to submit sensitive Personal Information.
+**Voluntarily Provided Personal Information.** We also collect any other Personal Information you choose to provide, including messages, chat transcripts, readings, session content (which may be via chat, video, audio, or other media), comments in social features, posts or interactions on our social media or communication forums, and information you provide in emails, texts, uploads, forums, or other communications, and other User Content as defined in our [Terms of Service](Terms_of_Service.md). This may include your comments, posts, reactions, and contact list information if you link or register through a Third-Party Social Media Service. User Content provided during readings, chats, and other communications on the Platform will or may be disclosed to Company to Company's providers of reading services, which may be human or artificial intelligence readers, and Third Party Servicers who service the Platform. Platform services may involve disclosure of relationship issues, health concerns, emotional struggles, religious/spiritual beliefs, family matters. Do not submit sensitive Personal Information that you do not wish to disclose. You are never required to submit sensitive Personal Information.
 
 We also collect any other Personal Information you choose to provide with us, including, without limitation, Personal Information you may provide in phone calls to us (which may be recorded for training and/or quality assurance purposes), emails or other written communications to us, comments in social features, comments on our social media or other communication forums we may provide from time to time in our sole discretion, your social media ID, searches and transactions you conduct through our Platform, and data you give us about other people. You shall not provide us with data about other people without their consent, nor data about them which is untrue, inaccurate, misleading, deceptive, bullying, abusive, harassing, illegal, or otherwise harmful, offensive, or irrelevant to the Platform.
 
 We only collect Personal Information about the following persons: (a) those whose explicit consent has been obtained, including, without limitation, through voluntary submission of such information to Company or via the Platform; (b) those whose Personal Information is required or permitted pursuant to contract/agreement for our Platform; (c) in order to take steps at the request of the data subject; (d) or with whom we have a legitimate business interest where our interests are not overridden by the individual's data protection interests, or fundamental rights and freedoms.
 
-If you would like to request a copy of your Personal Information, please email our Data Protection Officer at admin@delalunaanswers.com.
+If you would like to request a copy of your Personal Information, please email our Data Protection Officer at [admin@delalunaanswers.com](mailto:admin@delalunaanswers.com).
 
 ## PUBLIC PLATFORM
 
@@ -114,7 +114,7 @@ If or when you submit User Content to a public facing component of the Platform,
 
 In Company's sole discretion, from time to time, the Platform may contain links to other websites that are not operated by Us. If You click on a third party link, You will be directed to that third party's site. We strongly advise You to review the Terms of Service and Privacy Policy of every site You visit. You acknowledge and agree we have no control over and no liability for the content, Terms of Service, Privacy Policies, policies, practices, or operations of any third party sites or services.
 
-Providing You with the Platform may involve Third Party Servicers, as defined in the Terms of Service, who carry out work for us, in our sole discretion. For example, without limitation:
+Providing You with the Platform may involve Third Party Servicers, as defined in the [Terms of Service](Terms_of_Service.md), who carry out work for us, in our sole discretion. For example, without limitation:
 
 1. Our advisors (e.g. accountant, lawyer), providers of our data management programs, such as, without limitation, email and internet service providers, cloud providers who host data, data backup services, software developers, Platform managers, Platform designers, IT service providers, payment processors, couriers, freight forwarders, third-party ads measurement providers who may help us and advertisers measure the performance of ads shown on the Platform, compliance providers who may help us determine your eligibility to participate in programs or events, event planners, event hosts and venues, and other business servicers. Third Party Servicers may have access to your Personal Information on or within our Platform, and their use of your Personal Information will be governed by their Terms of Service and Privacy Policies, which you agree to by using our Platform.
 
@@ -122,7 +122,7 @@ Providing You with the Platform may involve Third Party Servicers, as defined in
 
 ## TRANSFER, PROCESSING, AND SHARING OF YOUR INFORMATION
 
-Our office and business operations are located in the United States. All Personal Information is transferred to and processed in the United States. your data, including Personal Information, is processed at our operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to — and maintained on — computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction.
+Our office and business operations are located in the United States. All Personal Information is transferred to and processed in the United States. Your data, including Personal Information, is processed at our operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to — and maintained on — computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction.
 
 In addition to any User Content that is displayed publicly due to the nature of a particular feature that may be public-facing, we may share Personal Information in the following ways:
 
@@ -134,13 +134,13 @@ In addition to any User Content that is displayed publicly due to the nature of 
 
 **In an emergency**. We may share Personal Information if we believe it's necessary to prevent imminent and serious bodily harm to a person.
 
-**To enforce our rights and promote safety and security**. We may share Personal Information if we believe your actions are inconsistent with our Terms of Service, rules, or other policies, or to protect the rights, property, and safety of the Platform, ourselves, our Company, or others.
+**To enforce our rights and promote safety and security**. We may share Personal Information if we believe your actions are inconsistent with our [Terms of Service](Terms_of_Service.md), rules, or other policies, or to protect the rights, property, and safety of the Platform, ourselves, our Company, or others.
 
 **With our affiliates**. We may share Personal Information between and among our parent, affiliate, subsidiary, and other companies under common control or ownership.
 
 **Mergers, Sales, and Acquisitions**. We may share and transfer your Personal Information as necessary if we enter into a merger, sale of our company assets, or purchase of another company's assets.
 
-**With our Business Relations**. We may share Personal Information with our Third Party Servicers and other Business Relations (as defined in the Terms of Service), as needed to provide the Platform and carry out the business purposes identified in this Privacy Policy.
+**With our Business Relations**. We may share Personal Information with our Third Party Servicers and other Business Relations (as defined in the [Terms of Service](Terms_of_Service.md)), as needed to provide the Platform and carry out the business purposes identified in this Privacy Policy.
 
 **Legal Reasons**. We may share Personal Information if we believe disclosure is in accordance with, or required by, any applicable law, regulation, legal process, or governmental request, including, but not limited to, meeting national security or law enforcement requirements, or to defend the rights or property of our company, to protect against or identify fraudulent transactions, or other legal reasons. Legal reasons may include legal requirements outside your country of residence. To the extent the Law allows it, we will attempt to provide you with prior notice before disclosing your information in response to such a request.
 
@@ -150,7 +150,7 @@ In addition to any User Content that is displayed publicly due to the nature of 
 
 ## DATA INTEGRITY AND SECURITY
 
-You acknowledge and agree that no data transmission or storage system can be guaranteed to be 100% secure. We will take reasonable steps to stop and remediate any unauthorized access, disclosure, alteration, or processing that we become aware of. The initial storage provider is Firebase by Google, and at least initially, there is no backup of data offered, as the Platform is being offered while it is still in developmental stages. Deletion of the Platform (app) from your device does not delete your data, only full deletion of your account deletes your Personal Information from Firebase. Contact us at admin@delalunaanswers.com to address any desired deletion of your Personal Information. We reserve the right to change the storage provider, and any Third Party Servicers, at any time, without notice.
+You acknowledge and agree that no data transmission or storage system can be guaranteed to be 100% secure. We will take reasonable steps to stop and remediate any unauthorized access, disclosure, alteration, or processing that we become aware of. The initial storage provider is Firebase by Google, and at least initially, there is no backup of data offered, as the Platform is being offered while it is still in developmental stages. Deletion of the Platform (app) from your device does not delete your data, only full deletion of your account deletes your Personal Information from Firebase. Contact us at [admin@delalunaanswers.com](mailto:admin@delalunaanswers.com) to address any desired deletion of your Personal Information. We reserve the right to change the storage provider, and any Third Party Servicers, at any time, without notice.
 
 ## DURATION OF PERSONAL INFORMATION STORAGE AND PROCESSING; DELETION
 
@@ -166,21 +166,21 @@ If you request that we delete your Personal Information, we may, in our sole and
 
 ## CONTACTING US
 
-If you have reason to believe that your interaction with us is no longer secure (for example, if you feel that the security of any account you might have with us has been compromised), or if you desire correction or deletion of your Personal Information, please immediately notify us of the problem by emailing our Data Protection Officer at admin@delalunaanswers.com.
+If you have reason to believe that your interaction with us is no longer secure (for example, if you feel that the security of any account you might have with us has been compromised), or if you desire correction or deletion of your Personal Information, please immediately notify us of the problem by emailing our Data Protection Officer at [admin@delalunaanswers.com](mailto:admin@delalunaanswers.com).
 
 ## TRUTHFULNESS AND INDEMNITY
 
-You agree not to input into our Platform or any other medium owned, managed, or controlled by us or any affiliate of us, any untrue, inaccurate, misleading, deceptive, bullying, abusive, harassing, illegal, or otherwise harmful, offensive, or irrelevant content (as determined by us), nor shall you input the Personal Information of another person or company without their express written consent. You will indemnify, defend, and hold harmless us, our employees, members, officers, directors, shareholders, contractors, Third Party Servicers, Business Relations, agents, and advisors, along with any third party whose Personal Information you misuse according to this policy ("Indemnified Parties") from and against any and all claims, losses, damages, actions, costs, expenses, and liabilities of any kind or nature whatsoever (including without limitation attorney's fees), incurred by an Indemnified Party, arising from or relating to violation by you or your representative of this Privacy Policy or our Terms of Service, or any act of deceit, dishonesty, fraud, violation of law, or violation of third party rights by you or your representative; and Indemnified Parties shall have the right to recover from you any and all losses and damages of any and every kind or nature arising therefrom or relating thereto.
+You agree not to input into our Platform or any other medium owned, managed, or controlled by us or any affiliate of us, any untrue, inaccurate, misleading, deceptive, bullying, abusive, harassing, illegal, or otherwise harmful, offensive, or irrelevant content (as determined by us), nor shall you input the Personal Information of another person or company without their express written consent. You will indemnify, defend, and hold harmless us, our employees, members, officers, directors, shareholders, contractors, Third Party Servicers, Business Relations, agents, and advisors, along with any third party whose Personal Information you misuse according to this policy ("Indemnified Parties") from and against any and all claims, losses, damages, actions, costs, expenses, and liabilities of any kind or nature whatsoever (including without limitation attorney's fees), incurred by an Indemnified Party, arising from or relating to violation by you or your representative of this Privacy Policy or our [Terms of Service](Terms_of_Service.md), or any act of deceit, dishonesty, fraud, violation of law, or violation of third party rights by you or your representative; and Indemnified Parties shall have the right to recover from you any and all losses and damages of any and every kind or nature arising therefrom or relating thereto.
 
 ## GDPR; DATA PROTECTION REPRESENTATIVE/AGENT
 
 Even though our business is based in the United States and primarily serves U.S. customers, our Privacy Policy is drafted with the protections and standards of the European Union's ("EU") General Data Protection Regulation ("GDPR") in mind, as some of the provisions overlap with various consumer data protection laws in the United States. GDPR Article 27 provides that non-EU businesses are exempt from appointing a GDPR representative if: (a) processing of the Personal Information of individuals located in the European Union or European Economic Area ("EU/EEA") is occasional and does not include large scale processing of special categories of data, does not include processing of Personal Information relating to criminal convictions and offenses, and is unlikely to result in a risk to the rights and freedoms of natural persons, taking into account the nature, context, scope, and purposes of the processing.
 
-**IF YOU ARE A SUBJECT OF OR RESIDE IN A COUNTRY SUBJECT TO THE EUROPEAN UNION'S GENERAL DATA PROTECTION REGULATIONS, OR OTHER NON-U.S. COUNTRY, CONTACT US BEFORE PROVIDING US WITH ANY PERSONAL INFORMATION ABOUT YOURSELF OR USING OUR SERVICES, AND CONTACT US WITH ANY CONCERNS YOU HAVE ABOUT OUR STORAGE, USE, OR PROCESSING OF YOUR PERSONAL INFORMATION, BY CONTACTING US AT ADMIN@DELALUNAANSWERS.COM.**
+**IF YOU ARE A SUBJECT OF OR RESIDE IN A COUNTRY SUBJECT TO THE EUROPEAN UNION'S GENERAL DATA PROTECTION REGULATIONS, OR OTHER NON-U.S. COUNTRY, CONTACT US BEFORE PROVIDING US WITH ANY PERSONAL INFORMATION ABOUT YOURSELF OR USING OUR SERVICES, AND CONTACT US WITH ANY CONCERNS YOU HAVE ABOUT OUR STORAGE, USE, OR PROCESSING OF YOUR PERSONAL INFORMATION, BY CONTACTING US AT [admin@delalunaanswers.com](mailto:admin@delalunaanswers.com).**
 
 ## CHANGES AND UPDATES.
 
-This Privacy Policy and our Terms of Service may be amended or updated by Company at any time, by posting updated terms on the Platform. User's continued use of the Platform constitutes User's acceptance and agreement to the then-current version.
+This Privacy Policy and our [Terms of Service](Terms_of_Service.md) may be amended or updated by Company at any time, by posting updated terms on the Platform. User's continued use of the Platform constitutes User's acceptance and agreement to the then-current version.
 
 You are advised to review this Privacy Policy periodically for any changes.
 
@@ -230,7 +230,7 @@ We use cookies for a number of reasons, including to:
 - Provide you with relevant advertising and analyze performance of the ads
 - Enable you to return to previous searches
 - Identify errors on our sites
-- Help with data protection and potentially detect and investigate malicious of fraudulent activity
+- Help with data protection and potentially detect and investigate malicious or fraudulent activity
 - Help us understand traffic to our site, including time and date of the visit, time and date of the last visit, and other information
 - Analyze how well our sites are performing
 
@@ -261,9 +261,9 @@ We also use other types of cookies to make our site engaging and useful to you:
     - Determine effectiveness of our advertising
     - Improve our Platform, including your experience on our site
 
-For analytics, our third-party service providers may use cookies to perform their services and may combine the information that they collect about you on our sites with other information that they have collected. For example, we may use Google Analytics cookies to monitor the performance of our sites. Our ability to use and share information collected by Google Analytics about your visit to our sites is restricted by the Google Analytics Terms of Use and the Google Privacy Policy. This Cookie Statement does not cover such third-parties' use of your information.
+    For analytics, our third-party service providers may use cookies to perform their services and may combine the information that they collect about you on our sites with other information that they have collected. For example, we may use Google Analytics cookies to monitor the performance of our sites. Our ability to use and share information collected by Google Analytics about your visit to our sites is restricted by the Google Analytics Terms of Use and the Google Privacy Policy. This Cookie Statement does not cover such third-parties' use of your information.
 
-Some analytics cookies can perform tasks essential and/or functional to online Platform like enabling site improvements and testing changes on a site.
+    Some analytics cookies can perform tasks essential and/or functional to online Platform like enabling site improvements and testing changes on a site.
 
 - **Targeting Cookies.** We and any third-party advertising partners we may engage from time to time may use advertising cookies to show you advertisements both on and off our sites that are based on your interests. We may allow third-parties to collect information about your online activities through cookies to perform their Platform and may combine the information that they collect about you on our sites with other information that they have collected. These third-parties include business partners who collect information when you view or interact with one of (1) their advertisements on our sites or (2) our advertising or booking information on their sites and advertising networks, which collect information about your interests when you view or interact with one of the advertisements or tracking mechanisms they place on many different sites on the Internet. Our partners may make assumptions about your interests, characteristics, or preferences and add you to groups based on those assumptions in order to show you tailored advertisements. We do not have access to the cookies these third-parties may use to collect information about your interests, and the information practices of these third-parties are not covered by this Cookie Statement, or our Privacy Policy.
 
